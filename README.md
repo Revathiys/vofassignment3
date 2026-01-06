@@ -1,4 +1,6 @@
 # Vaults of Code Assignment 3 - Creative Internship Cards
+## output:
+<img width="1683" height="667" alt="Screenshot 2026-01-06 132751" src="https://github.com/user-attachments/assets/eece956a-da28-4060-84aa-bf57e4d21dbc" />
 
 ## Objective
 Create a creative internship cards webpage showcasing internship opportunities. This project demonstrates HTML and CSS skills with modern design techniques.
